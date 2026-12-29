@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Her Music Space ❤️</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- MAIN MUSIC PLAYER -->
+    <div class="music-container">
+
+        <!-- WEBSITE HEADING -->
+        <h1>Her Music Space ❤️</h1>
+
+        <p>A little world of your beautiful voice.</p>
+
+        <!-- ALBUM COVER -->
+        <div class="album-art">
+            <img
+                src="https://placehold.co/300x300/30203d/ffb6d5?text=Your+Photo"
+                alt="Album Cover">
+        </div>
+
+        <!-- SONG DETAILS -->
+        <div class="song-info">
+
+            <h2>Our First Song</h2>
+
+            <p>Your voice, my favourite melody.</p>
+
+        </div>
+
+        <!-- MUSIC PROGRESS BAR -->
+         
+        <div class="progress-area">
+        <div class="progress-bar"></div>
+        </div>
+
+        <!-- SONG TIMING -->
+        <div class="time">
+        <span class="current-time">0:00</span>
+        <span class="duration">0:00</span>
+        </div>
+
+        <!-- PLAYER BUTTONS -->
+        <div class="controls">
+
+            <button class="prev-btn">⏮</button>
+
+            <button class="play-btn">▶</button>
+
+            <button class="next-btn">⏭</button>
+
+        </div>
+
+        <!-- VOLUME CONTROL -->
+    <div class="volume-control">
+
+    <span>🔈</span>
+
+    <input
+        type="range"
+        id="volume"
+        min="0"
+        max="1"
+        step="0.01"
+        value="1"
+    >
+
+    <span>🔊</span>
+
+    </div>
+
+    </div>
+
+
+        <!-- PLAYLIST -->
+    <div class="playlist">
+
+    <h3>Our Playlist ❤️</h3>
+
+    <div class="song-list">
+        <!-- Songs will appear here dynamically -->
+    </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
